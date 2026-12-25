@@ -145,7 +145,7 @@ internal sealed class ExportSelectionDialog : Form
 
         selectedPanel.Controls.Add(new Label
         {
-            Text = "Selected for Export",
+            Text = "Selected for Export (Filter)",
             Dock = DockStyle.Fill,
             TextAlign = ContentAlignment.MiddleLeft,
             Font = new Font(Font, FontStyle.Bold)
@@ -233,7 +233,7 @@ internal sealed class ExportSelectionDialog : Form
         footer.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 65));
         footer.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 35));
 
-        onlyLastSourceTagCheckBox.Text = "Keep only the final logger name segment";
+        onlyLastSourceTagCheckBox.Text = "Keep only the final logger name segment (c instead of a.b.c)";
         onlyLastSourceTagCheckBox.AutoSize = true;
         onlyLastSourceTagCheckBox.Anchor = AnchorStyles.Left | AnchorStyles.Top;
         onlyLastSourceTagCheckBox.TextAlign = ContentAlignment.MiddleLeft;
@@ -256,7 +256,7 @@ internal sealed class ExportSelectionDialog : Form
         };
         resultButtons.Controls.Add(cancelButton);
 
-        okButton.Text = "OK";
+        okButton.Text = "Export";
         okButton.Width = 88;
         okButton.Height = 30;
         okButton.Click += (_, _) =>

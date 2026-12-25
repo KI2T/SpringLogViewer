@@ -57,7 +57,7 @@ internal sealed class MainForm : Form
             WrapContents = false
         };
 
-        openButton.Text = "Open Log...";
+        openButton.Text = "Open Log (browse)...";
         openButton.Width = 125;
         openButton.Height = 30;
         openButton.Click += (_, _) => OpenLog();
@@ -70,8 +70,8 @@ internal sealed class MainForm : Form
         exportButton.Click += (_, _) => ExportFilteredLog();
         top.Controls.Add(exportButton);
 
-        openAndFilterButton.Text = "Open and Filter...";
-        openAndFilterButton.Width = 195;
+        openAndFilterButton.Text = "Select file and auto-export using filter history (browse)...";
+        openAndFilterButton.Width = 315;
         openAndFilterButton.Height = 30;
         openAndFilterButton.Click += (_, _) => OpenAndFilterLog();
         top.Controls.Add(openAndFilterButton);
